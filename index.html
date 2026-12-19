@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050b18">
+<title>J.A.R.V.I.S.</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="scanline"></div>
+<header>
+  <div class="brand"><span class="core"></span><div><b>J.A.R.V.I.S.</b><small>PERSONAL INTELLIGENCE SYSTEM</small></div></div>
+  <div class="status"><i></i><span id="statusText">CONNECTING</span></div>
+</header>
+<main>
+  <section class="hero panel">
+    <div class="eyebrow">SYSTEM INTERFACE <span>///</span> LOCAL NETWORK</div>
+    <div class="orb-wrap">
+      <div class="ring ring-a"></div><div class="ring ring-b"></div><div class="ring ring-c"></div>
+      <div class="orb"><div class="orb-core"></div></div>
+      <div class="orbit-label label-one">VOICE INPUT</div><div class="orbit-label label-two">AI CORE</div>
+    </div>
+    <h1>Good evening.</h1>
+    <p class="sub">Your assistant is standing by.</p>
+    <div class="clock" id="clock">--:--:--</div>
+    <div class="actions">
+      <button class="primary" id="listenBtn">◉ &nbsp; START VOICE</button>
+      <button class="secondary" id="speakToggle">VOICE: ON</button>
+    </div>
+    <p class="hint" id="voiceHint">Press Start Voice and speak a command. Browser speech recognition works best in Chrome.</p>
+  </section>
+
+  <section class="grid">
+    <div class="panel chat-panel">
+      <div class="panel-head"><span>◈ COMMAND CONSOLE</span><span class="tiny">LIVE</span></div>
+      <div id="chatLog" class="chat-log"><div class="message system">JARVIS interface initialized. Enter a command below.</div></div>
+      <form id="chatForm"><input id="messageInput" autocomplete="off" placeholder="Ask JARVIS something..." /><button class="send">SEND ↗</button></form>
+    </div>
+    <div class="panel">
+      <div class="panel-head"><span>▤ TASK MATRIX</span><span class="tiny">LOCAL</span></div>
+      <form id="taskForm" class="task-form"><input id="taskInput" placeholder="Add a task..." /><button class="send">+</button></form>
+      <div id="tasks" class="tasks"></div>
+    </div>
+  </section>
+
+  <section class="panel app-panel">
+    <div class="panel-head"><span>▣ APPROVED PC SHORTCUTS</span><span class="tiny">WINDOWS</span></div>
+    <div class="app-grid">
+      <button data-app="notepad"><b>▤</b>Notepad</button>
+      <button data-app="calculator"><b>＋</b>Calculator</button>
+      <button data-app="paint"><b>◩</b>Paint</button>
+      <button data-app="explorer"><b>▰</b>File Explorer</button>
+    </div>
+    <p class="hint">For safety, JARVIS can only launch these approved apps in this starter version.</p>
+  </section>
+  <footer>JARVIS // BUILD 0.1 // RUNNING ON YOUR LOCAL NETWORK</footer>
+</main>
+<script src="/static/app.js"></script>
+</body></html>
